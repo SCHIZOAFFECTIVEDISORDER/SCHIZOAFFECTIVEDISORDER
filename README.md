@@ -10,3 +10,10 @@ $${\color{#64615A} | \space ??? \space / \space May \space / \space 2007 \space 
 $${\color{#64615A} \space MDNI }$$
 </details> 
 
+<div align="center" ><details>
+<summary> you will escape </summary>
+$${\color{#64615A} \space when \space you \space start \space to \space dream \space about \space it,}$$
+$${\color{#64615A} | \space do \space not \space resist \space . \space † }$$
+$${\color{#64615A} \space you \space will \space learn \space its \space name}$$
+$${\color{#64615A} \space and \space it \space will \space be \space beautiful.}$$
+</details> 
