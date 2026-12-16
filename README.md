@@ -25,4 +25,5 @@ $${\color{#53493B} \space and \space it \space will \space be \space beautiful.}
   <img src="https://api.visitorbadge.io/api/visitors?path=https://github.com/humanmaIware/YOUR_REPO&label=ammunition&labelColor=%44443C&countColor=%44443C&style=plastic&labelStyle=upper" />
 </p>
 
-<img width="150" height="150" alt="resized" align="right" src="buttons.png"/>
+
+<img width="50" height="50" alt="resized" align="center" src="quantum.png"/>
