@@ -16,3 +16,8 @@ $${\color{#53493B} | \space do \space not \space resist \space . \space † }$$
 $${\color{#53493B} \space you \space will \space learn \space its \space name}$$
 $${\color{#53493B} \space and \space it \space will \space be \space beautiful.}$$
 </details> 
+
+
+<p align="center">
+  <img src="https://api.visitorbadge.io/api/visitors?path=https://github.com/humanmaIware/YOUR_REPO&label=ammo spent&labelColor=%44443C&countColor=%#8a7d77&style=plastic&labelStyle=upper" />
+</p>
