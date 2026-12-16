@@ -1,7 +1,5 @@
 <img width="500" height="500" alt="resized" align="left" src="untitled..png" />
 
-<img width="150" height="150" alt="resized" align="right" src="buttons.png"/>
-
 <img width="150" height="150" alt="resized" align="center" src="knife.png"/>
 
 <img align="left"
