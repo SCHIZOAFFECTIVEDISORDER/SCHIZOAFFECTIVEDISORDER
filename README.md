@@ -1,6 +1,6 @@
 <img width="500" height="500" alt="resized" align="left" src="untitled..png" />
 
-<img width="140" height="140" alt="resized" align="left" src="knife.png"/>
+<img width="200" height="200" alt="resized" align="left" src="knife.png"/>
 
 <img align="left"
 src="https://readme-typing-svg.demolab.com?font=Jim+Nightshade&size=27&pause=1000&color=938E88&center=true&vCenter=true&width=300&height=70&lines=As+above+.+.+.;so+below+.;Our+external+world+,;is+created+by+our+internal+world+."
