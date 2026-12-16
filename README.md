@@ -11,8 +11,8 @@ $${\color{#64615A} \space MDNI }$$
 
 <div align="center" ><details>
 <summary> you will escape </summary>
-$${\color{#64615A} \space when \space you \space start \space to \space dream \space about \space it,}$$
-$${\color{#64615A} | \space do \space not \space resist \space . \space † }$$
-$${\color{#64615A} \space you \space will \space learn \space its \space name}$$
-$${\color{#64615A} \space and \space it \space will \space be \space beautiful.}$$
+$${\color{#53493B} \space when \space you \space start \space to \space dream \space about \space it,}$$
+$${\color{#53493B} | \space do \space not \space resist \space . \space † }$$
+$${\color{#53493B} \space you \space will \space learn \space its \space name}$$
+$${\color{#53493B} \space and \space it \space will \space be \space beautiful.}$$
 </details> 
