@@ -26,4 +26,4 @@ $${\color{#53493B} \space and \space it \space will \space be \space beautiful.}
 </p>
 
 
-<img width="50" height="50" alt="resized" align="center" src="quantum.png"/>
+<img width="150" height="150" alt="resized" align="center" src="quantum.png"/>
