@@ -1,6 +1,6 @@
-<img width="150" height="150" alt="resized" align="center" src="buttons.png"/>
-
 <img width="500" height="500" alt="resized" align="left" src="untitled..png" />
+
+<img width="150" height="150" alt="resized" align="center" src="buttons.png"/>
 
 <img width="150" height="150" alt="resized" align="left" src="knife.png"/>
 
