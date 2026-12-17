@@ -3,7 +3,7 @@
 <img width="180" height="180" alt="resized" align="center" src="knife.png"/>
   
 <div align="right" ><details>
-<summary> Username: ? Password: ? </summary>
+<summary> the collective unconscious </summary>
 $${\color{#64615A} | \space ??? \space / \space May \space / \space 2007 \space † }$$
 $${\color{#4CC220} \space MDNI }$$
 </details> 
